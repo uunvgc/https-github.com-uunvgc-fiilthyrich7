@@ -1,0 +1,9 @@
+{
+  "name": "fiillthy14",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd fiilthy && npm install && npm run build",
+    "start": "cd fiilthy && npm start"
+  }
+}

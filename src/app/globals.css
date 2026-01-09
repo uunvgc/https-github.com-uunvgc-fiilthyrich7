@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 10% 3.9%; /* Matte Black */
+    --foreground: 210 40% 98%; /* Light Gray */
+    --card: 240 5% 8%; /* Darker Card */
+    --card-foreground: 210 40% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 25 95% 53%; /* Metallic Orange */
+    --primary-foreground: 25 85% 10%; /* Dark text for Orange buttons */
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 15% 15%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 210 90% 60%; /* Bright Blue */
+    --accent-foreground: 210 90% 10%;
+    --destructive: 0 72% 51%; /* Destructive Red */
+    --destructive-foreground: 210 40% 98%;
+    --border: 240 4% 16%; /* Darker Border */
+    --input: 240 4% 16%;
+    --ring: 25 95% 53%; /* Orange Ring */
+    --radius: 0.5rem;
+
+    --chart-1: 25 95% 53%;
+    --chart-2: 210 90% 60%;
+    --chart-3: 25 80% 65%;
+    --chart-4: 210 80% 70%;
+    --chart-5: 210 40% 98%;
+    
+    --sidebar-background: 240 10% 5%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 25 95% 53%;
+    --sidebar-primary-foreground: 25 85% 10%;
+    --sidebar-accent: 25 95% 53%;
+    --sidebar-accent-foreground: 25 85% 10%;
+    --sidebar-border: 240 4% 16%;
+    --sidebar-ring: 25 95% 53%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%; /* Matte Black */
+    --foreground: 210 40% 98%; /* Light Gray */
+    --card: 240 5% 8%; /* Darker Card */
+    --card-foreground: 210 40% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 25 95% 53%; /* Metallic Orange */
+    --primary-foreground: 25 85% 10%; /* Dark text for Orange buttons */
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 15% 15%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 210 90% 60%; /* Bright Blue */
+    --accent-foreground: 210 90% 10%;
+    --destructive: 0 72% 51%; /* Destructive Red */
+    --destructive-foreground: 210 40% 98%;
+    --border: 240 4% 16%; /* Darker Border */
+    --input: 240 4% 16%;
+    --ring: 25 95% 53%; /* Orange Ring */
+
+    --chart-1: 25 95% 53%;
+    --chart-2: 210 90% 60%;
+    --chart-3: 25 80% 65%;
+    --chart-4: 210 80% 70%;
+    --chart-5: 210 40% 98%;
+    
+    --sidebar-background: 240 10% 5%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 25 95% 53%;
+    --sidebar-primary-foreground: 25 85% 10%;
+    --sidebar-accent: 25 95% 53%;
+    --sidebar-accent-foreground: 25 85% 10%;
+    --sidebar-border: 240 4% 16%;
+    --sidebar-ring: 25 95% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
